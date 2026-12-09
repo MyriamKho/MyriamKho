@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- BANNIÈRE DYNAMIQUE (TYPING EFFECT) -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=00F0FF&center=true&vCenter=true&repeat=true&width=820&height=65&lines=MYRIAM+KHORCHANI+%7C+SYS+%26+NET+ENGINEER;TECHNICIENNE+SYST%C3%88MES+%26+R%C3%89SEAUX+EN+APPRENTISSAGE;BTS+SIO+SISR+%E2%80%A2+CYBERS%C3%89CURIT%C3%89+%E2%80%A2+ROOT-ME" alt="Myriam Khorchani Banner" />
+<img src="https://images.unsplash.com/photo-1575365717666-1a84be3fd104?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Myriam Khorchani Banner" />
 
 <br/>
 
