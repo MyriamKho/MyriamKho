@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- BANNIÈRE DYNAMIQUE (TYPING EFFECT) -->
-<img src="https://images.unsplash.com/photo-1575365717666-1a84be3fd104?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Myriam Khorchani Banner" />
+<img src="[https://images.unsplash.com/photo-1575365717666-1a84be3fd104?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D](https://images.unsplash.com/photo-1575365717666-1a84be3fd104?w=2000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)" alt="Myriam Khorchani Banner" />
 
 <br/>
 
