@@ -16,18 +16,40 @@
     <!-- EMPLACEMENT PHOTO D'IDENTITÉ (CARACTÈRES SPÉCIAUX & VARIATIONS DE VERT) -->
     <td style="width: 34%; background-color: #030A03; border: 1px solid #00FF41; padding: 10px; vertical-align: middle; text-align: center;">
       <pre style="background-color: #030A03; margin: 0; padding: 0; font-size: 11px; line-height: 1.15; letter-spacing: 0.5px;">
-<span style="color: #00FF41;">┌──────────────────────────┐</span>
-<span style="color: #009926;">│</span> <span style="color: #004D13;">░░░░░░░░░░░░░░░░░░░░░░░░</span> <span style="color: #009926;">│</span>
-<span style="color: #009926;">│</span> <span style="color: #00771E;">░░▒▒▓▓████████████▓▓▒▒░░</span> <span style="color: #009926;">│</span>
-<span style="color: #009926;">│</span> <span style="color: #00B32C;">░▒▓██████████████████▓▒░</span> <span style="color: #009926;">│</span>
-<span style="color: #009926;">│</span> <span style="color: #00FF41;">▒▓█████</span><span style="color: #B8FFCA;">▄▄▄▄</span><span style="color: #00FF41;">██████</span><span style="color: #B8FFCA;">▄▄▄▄</span><span style="color: #00FF41;">████▓▒</span> <span style="color: #009926;">│</span>
-<span style="color: #009926;">│</span> <span style="color: #00FF41;">▓█████</span><span style="color: #7CFF9E;">▐▀██▀▌</span><span style="color: #00E639;">████</span><span style="color: #7CFF9E;">▐▀██▀▌</span><span style="color: #00FF41;">████▓</span> <span style="color: #009926;">│</span>
-<span style="color: #009926;">│</span> <span style="color: #00E639;">▓██████████</span><span style="color: #39FF14;">▄▀▀▄</span><span style="color: #00E639;">██████████▓</span> <span style="color: #009926;">│</span>
-<span style="color: #009926;">│</span> <span style="color: #00CC33;">▒▓█████████</span><span style="color: #7CFF9E;">▀▄▄▀</span><span style="color: #00CC33;">█████████▓▒</span> <span style="color: #009926;">│</span>
-<span style="color: #009926;">│</span> <span style="color: #00B32C;">░▒▓███████</span><span style="color: #00FF41;">▄▀▀▀▀▀▀▄</span><span style="color: #00B32C;">███████▓▒░</span> <span style="color: #009926;">│</span>
-<span style="color: #009926;">│</span> <span style="color: #009926;">░░▒▓████████████████████▓▒░░</span> <span style="color: #009926;">│</span>
-<span style="color: #009926;">│</span> <span style="color: #00771E;">░░▒▒▓▓▓██████████████▓▓▓▒▒░░</span> <span style="color: #009926;">│</span>
-<span style="color: #009926;">│</span> <span style="color: #005C17;">░░░▒▒▒▓▓▓▓████████▓▓▓▓▒▒▒░░░</span> <span style="color: #009926;">│</span>
+.:^^~~~~~~~~~~^^:.
+                     .:~7Y55PPPPPPPPPPPP55Y7~:.
+                  .:!JPPPPPPPPPPPPPPPPPPPPPPPPJ!:.
+                .:?PPPPPPPPPPPPPPPPPPPPPPPPPPPPPP?:
+               .!PGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGP!.
+              :7GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG7:
+             :JGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGJ:
+            :YGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGY:
+           .7GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG7.
+           !GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG!
+           !GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG!
+           !GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG!
+           !GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG!
+           :YGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGY:
+            :JGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGJ:
+             :7PGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGP7:
+              .:?Y5PPPPPPPPPPPPPPPPPPPPPPPPPPPPPP5Y?:.
+                 .:~7JJ55555555555555555555JJ7~:.
+                       ..::^^^^^^^^^^^^^^::..
+                     .:!7JYYYYYYYYYYYYYYYYYYJ7!:.
+                   .:?Y555555555555555555555555Y?:.
+                  :7PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP7:
+                 :JPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPJ:
+                :YPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPY:
+                !PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP!
+                !PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP!
+                !PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP!
+                !PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP!
+                :YPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPY:
+                 :JPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPJ:
+                  :7PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP7:
+                   .:?Y555555555555555555555555Y?:.
+                     .:!7JYYYYYYYYYYYYYYYYYYJ7!:.
+                        ..::^^^^^^^^^^^^^^::..
 <span style="color: #00FF41;">└──────────────────────────┘</span>
 <span style="color: #7CFF9E;">[ PHOTO D'IDENTITÉ // CV ]</span>
       </pre>
