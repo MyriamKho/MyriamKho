@@ -1,56 +1,131 @@
-<div align="center">
+<div align="center" style="background-color: #000000; color: #00FF41; padding: 24px; border: 2px solid #00FF41; border-radius: 10px; font-family: 'Courier New', Courier, monospace;">
 
-<!-- BANNIÈRE DYNAMIQUE (TYPING EFFECT) -->
-<img src="[https://images.unsplash.com/photo-1575365717666-1a84be3fd104?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D](https://images.unsplash.com/photo-1575365717666-1a84be3fd104?w=2000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)" alt="Myriam Khorchani Banner" />
+<!-- EN-TÊTE CARTE D'IDENTITÉ -->
+<pre style="background-color: #000000; color: #00FF41; border: none; margin: 0; padding: 0; font-size: 13px; line-height: 1.25;">
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  <span style="color: #7CFF9E;">◈ RÉPUBLIQUE NUMÉRIQUE // CARTE D'IDENTITÉ TECHNIQUE ◈</span>       <span style="color: #009926;">[ID: MK-SISR-2026]</span> ║
+║  <span style="color: #00CC33;">SYSTÈMES • RÉSEAUX • BTS SIO OPTION SISR • ANGERS (49)</span>                        ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+</pre>
 
 <br/>
 
-<!-- PERSONNAGE CYBERPUNK EN LÉGER MOUVEMENT -->
-<img src="https://raw.githubusercontent.com/MyriamKho/MyriamKho/main/cyber-hero.svg" alt="Myriam Khorchani Cyberpunk Visual" width="680" />
+<!-- CORPS DE LA CARTE : PHOTO SPÉCIAUX + INFOS IDENTITÉ -->
+<table style="width: 100%; background-color: #000000; color: #00FF41; border-collapse: collapse; border: 1px solid #00FF41;">
+  <tr>
+    <!-- EMPLACEMENT PHOTO D'IDENTITÉ (CARACTÈRES SPÉCIAUX & VARIATIONS DE VERT) -->
+    <td style="width: 34%; background-color: #030A03; border: 1px solid #00FF41; padding: 10px; vertical-align: middle; text-align: center;">
+      <pre style="background-color: #030A03; margin: 0; padding: 0; font-size: 11px; line-height: 1.15; letter-spacing: 0.5px;">
+<span style="color: #00FF41;">┌──────────────────────────┐</span>
+<span style="color: #009926;">│</span> <span style="color: #004D13;">░░░░░░░░░░░░░░░░░░░░░░░░</span> <span style="color: #009926;">│</span>
+<span style="color: #009926;">│</span> <span style="color: #00771E;">░░▒▒▓▓████████████▓▓▒▒░░</span> <span style="color: #009926;">│</span>
+<span style="color: #009926;">│</span> <span style="color: #00B32C;">░▒▓██████████████████▓▒░</span> <span style="color: #009926;">│</span>
+<span style="color: #009926;">│</span> <span style="color: #00FF41;">▒▓█████</span><span style="color: #B8FFCA;">▄▄▄▄</span><span style="color: #00FF41;">██████</span><span style="color: #B8FFCA;">▄▄▄▄</span><span style="color: #00FF41;">████▓▒</span> <span style="color: #009926;">│</span>
+<span style="color: #009926;">│</span> <span style="color: #00FF41;">▓█████</span><span style="color: #7CFF9E;">▐▀██▀▌</span><span style="color: #00E639;">████</span><span style="color: #7CFF9E;">▐▀██▀▌</span><span style="color: #00FF41;">████▓</span> <span style="color: #009926;">│</span>
+<span style="color: #009926;">│</span> <span style="color: #00E639;">▓██████████</span><span style="color: #39FF14;">▄▀▀▄</span><span style="color: #00E639;">██████████▓</span> <span style="color: #009926;">│</span>
+<span style="color: #009926;">│</span> <span style="color: #00CC33;">▒▓█████████</span><span style="color: #7CFF9E;">▀▄▄▀</span><span style="color: #00CC33;">█████████▓▒</span> <span style="color: #009926;">│</span>
+<span style="color: #009926;">│</span> <span style="color: #00B32C;">░▒▓███████</span><span style="color: #00FF41;">▄▀▀▀▀▀▀▄</span><span style="color: #00B32C;">███████▓▒░</span> <span style="color: #009926;">│</span>
+<span style="color: #009926;">│</span> <span style="color: #009926;">░░▒▓████████████████████▓▒░░</span> <span style="color: #009926;">│</span>
+<span style="color: #009926;">│</span> <span style="color: #00771E;">░░▒▒▓▓▓██████████████▓▓▓▒▒░░</span> <span style="color: #009926;">│</span>
+<span style="color: #009926;">│</span> <span style="color: #005C17;">░░░▒▒▒▓▓▓▓████████▓▓▓▓▒▒▒░░░</span> <span style="color: #009926;">│</span>
+<span style="color: #00FF41;">└──────────────────────────┘</span>
+<span style="color: #7CFF9E;">[ PHOTO D'IDENTITÉ // CV ]</span>
+      </pre>
+    </td>
+
+    <!-- CHAMPS D'IDENTITÉ -->
+    <td style="width: 66%; background-color: #000000; border: 1px solid #00FF41; padding: 14px; vertical-align: top; text-align: left;">
+      <pre style="background-color: #000000; color: #00FF41; border: none; margin: 0; padding: 0; font-size: 13px; line-height: 1.45;">
+<span style="color: #009926;">NOM / PRÉNOM   :</span> <span style="color: #7CFF9E;"><strong>KHORCHANI Myriam</strong></span>
+<span style="color: #009926;">STATUT         :</span> <span style="color: #00FF41;">Étudiante BTS SIO option SISR (Rentrée 2026)</span>
+<span style="color: #009926;">OBJECTIF       :</span> <span style="color: #00FF41;">Alternance Systèmes &amp; Réseaux (1 sem. cours / 1 sem. entreprise)</span>
+<span style="color: #009926;">LOCALISATION   :</span> <span style="color: #00FF41;">Angers centre (49) — Mobilité : tout Angers</span>
+<span style="color: #009926;">TÉLÉPHONE      :</span> <span style="color: #00FF41;">06 65 62 85 61</span>
+<span style="color: #009926;">COURRIEL       :</span> <span style="color: #00FF41;">myriamkhorchani71@gmail.com</span>
+<span style="color: #009926;">LANGUES        :</span> <span style="color: #00FF41;">Français (natif) • Anglais (intermédiaire)</span>
+<span style="color: #009926;">MENTIONS       :</span> <span style="color: #39FF14;">◈ Rebond Sup  ◈ FUN MOOC  ◈ Root-Me : Mko44</span>
+      </pre>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-<!-- BADGES STATUT & IDENTITÉ -->
-<img src="https://img.shields.io/badge/ROLE-Technicienne%20Syst%C3%A8mes%20%26%20R%C3%A9seaux%20(Apprentissage)-090D16?style=for-the-badge&logo=linux&logoColor=00F0FF&labelColor=0D1117" alt="Role Badge"/>
-<img src="https://img.shields.io/badge/CURSUS-BTS%20SIO%20SISR-120810?style=for-the-badge&logo=gnu-bash&logoColor=FF2A5F&labelColor=0D1117" alt="BTS SIO SISR"/>
-<img src="https://img.shields.io/badge/ROOT--ME-Mko44-051612?style=for-the-badge&logo=hackthebox&logoColor=00FF88&labelColor=0D1117" alt="Root-Me Mko44"/>
+<!-- LIENS SOUS FORME DE RECTANGLES -->
+<table style="width: 100%; background-color: #000000; border-collapse: separate; border-spacing: 10px 6px;">
+  <tr>
+    <td style="width: 25%; background-color: #000000; border: 2px solid #00FF41; text-align: center; padding: 10px;">
+      <a href="https://github.com/MyriamKho" target="_blank" style="color: #00FF41; text-decoration: none; font-weight: bold;">
+        ┌──────────────┐<br/>│   GITHUB     │<br/>└──────────────┘
+      </a>
+    </td>
+    <td style="width: 25%; background-color: #000000; border: 2px solid #00FF41; text-align: center; padding: 10px;">
+      <a href="https://www.linkedin.com/in/myriam-khorchani-855453433/" target="_blank" style="color: #00FF41; text-decoration: none; font-weight: bold;">
+        ┌──────────────┐<br/>│   LINKEDIN   │<br/>└──────────────┘
+      </a>
+    </td>
+    <td style="width: 25%; background-color: #000000; border: 2px solid #00FF41; text-align: center; padding: 10px;">
+      <a href="https://www.root-me.org/Mko44" target="_blank" style="color: #00FF41; text-decoration: none; font-weight: bold;">
+        ┌──────────────┐<br/>│   ROOT-ME    │<br/>└──────────────┘
+      </a>
+    </td>
+    <td style="width: 25%; background-color: #000000; border: 2px solid #00FF41; text-align: center; padding: 10px;">
+      <a href="mailto:myriamkhorchani71@gmail.com" style="color: #00FF41; text-decoration: none; font-weight: bold;">
+        ┌──────────────┐<br/>│    EMAIL     │<br/>└──────────────┘
+      </a>
+    </td>
+  </tr>
+</table>
 
-<br/><br/>
+<br/>
 
-<!-- LIENS DE CONTACT & PROFILS -->
-<a href="https://www.linkedin.com/in/myriam-khorchani-855453433/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Myriam%20Khorchani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:myriamkhorchani71@gmail.com">
-  <img src="https://img.shields.io/badge/Email-myriamkhorchani71%40gmail.com-FF2A5F?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/MyriamKho" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-MyriamKho-161B22?style=for-the-badge&logo=github&logoColor=00F0FF" alt="GitHub"/>
-</a>
-<a href="https://www.root-me.org/Mko44" target="_blank">
-  <img src="https://img.shields.io/badge/Root--Me-Mko44-00FF88?style=for-the-badge&logo=shield&logoColor=05080F" alt="Root-Me"/>
-</a>
+<!-- RUBRIQUES DE LA CARTE D'IDENTITÉ -->
+<div style="text-align: left; background-color: #000000; color: #00FF41; border: 1px solid #00FF41; padding: 16px;">
+
+<h3 style="color: #7CFF9E; border-bottom: 1px solid #009926; padding-bottom: 4px;">▸ PROFIL</h3>
+<p style="color: #00FF41;">
+Étudiante en BTS SIO option SISR, à la recherche d'une alternance en systèmes et réseaux dès septembre 2026. Passionnée par l'informatique depuis ma découverte du dispositif Rebond Sup, je multiplie depuis les projets d'auto-formation en réseaux et en Python. Mon stage au service informatique de l'Université d'Angers a confirmé mon goût pour le support utilisateurs et la gestion d'un parc informatique.
+</p>
+
+<h3 style="color: #7CFF9E; border-bottom: 1px solid #009926; padding-bottom: 4px;">▸ COMPÉTENCES</h3>
+<pre style="background-color: #000000; color: #00FF41; border: 1px solid #00661A; padding: 12px; font-size: 12.5px; line-height: 1.4;">
+┌──────────────────────┬────────────────────────────────────────────────────────────────────┐
+│ <span style="color: #7CFF9E;">SYSTÈMES</span>             │ • Windows &amp; Linux (dual boot sur poste personnel)                  │
+│                      │ • Gestion des fichiers et comptes utilisateurs sous Windows           │
+│                      │ • Premiers pas sous Linux (terminal, commandes de base, distrib.)  │
+├──────────────────────┼────────────────────────────────────────────────────────────────────┤
+│ <span style="color: #7CFF9E;">RÉSEAUX</span>              │ • Notions TCP/IP, adressage IP et fonctionnement d'un réseau        │
+│                      │ • Configuration réseau simple &amp; découverte des réseaux (en cours)  │
+├──────────────────────┼────────────────────────────────────────────────────────────────────┤
+│ <span style="color: #7CFF9E;">OUTILS &amp; LANGAGES</span>    │ • Python (initiation : variables, conditions, boucles)             │
+│                      │ • Pack Office • Algorithmique • Culture numérique / IT (FUN MOOC)  │
+├──────────────────────┼────────────────────────────────────────────────────────────────────┤
+│ <span style="color: #7CFF9E;">MÉTHODE &amp; QUALITÉS</span>   │ • Auto-formation &amp; veille techno • Résolution méthodique          │
+│                      │ • Rigueur &amp; organisation • Sens du service client • Esprit d'équipe│
+│                      │ • Adaptabilité                                                     │
+└──────────────────────┴────────────────────────────────────────────────────────────────────┘
+</pre>
+
+<h3 style="color: #7CFF9E; border-bottom: 1px solid #009926; padding-bottom: 4px;">▸ EXPÉRIENCE PROFESSIONNELLE</h3>
+<ul>
+  <li><span style="color: #7CFF9E;"><strong>Stage informatique — Université d'Angers (Service informatique)</strong></span> : support utilisateurs et assistance de premier niveau, diagnostic et suivi des incidents matériels et logiciels, découverte du parc informatique et de l'environnement réseau.</li>
+  <li><span style="color: #7CFF9E;"><strong>Stage informatique — Mairie de Saumur (Service informatique)</strong></span> : gestion du parc informatique (postes, matériel).</li>
+  <li><span style="color: #7CFF9E;"><strong>Employée de caisse — Action Intérim</strong></span> : gestion des transactions, clôture de caisse et traitement des anomalies en autonomie.</li>
+  <li><span style="color: #7CFF9E;"><strong>Employée polyvalente — McDonald's</strong></span> : utilisation quotidienne des systèmes de caisse et bornes, gestion des flux clients et priorisation.</li>
+</ul>
+
+<h3 style="color: #7CFF9E; border-bottom: 1px solid #009926; padding-bottom: 4px;">▸ PROJETS, FORMATION &amp; CENTRES D'INTÉRÊT</h3>
+<ul>
+  <li><span style="color: #7CFF9E;"><strong>BTS SIO - Option SISR (Rentrée 2026)</strong></span> : My Digital School, Angers en alternance — Solutions d'Infrastructure, Systèmes et Réseaux.</li>
+  <li><span style="color: #7CFF9E;"><strong>Licence PluriPASS (2025-2026)</strong></span> : Université d'Angers — Sciences fondamentales et méthodologie du travail universitaire.</li>
+  <li><span style="color: #7CFF9E;"><strong>Baccalauréat général (2025)</strong></span> : Spécialités Mathématiques &amp; HGGSP, option Mathématiques expertes — raisonnement logique, programmation et algorithmique.</li>
+  <li><span style="color: #7CFF9E;"><strong>Auto-formation &amp; veille (2025-2026)</strong></span> : initiation à Python (Rebond Sup / FUN MOOC), découverte des réseaux, dépannage de premier niveau, veille active.</li>
+  <li><span style="color: #7CFF9E;"><strong>Centres d'intérêt</strong></span> : nouvelles technologies, lecture.</li>
+</ul>
 
 </div>
 
----
+</div>
+```[cite: 2]
 
-## `0x01 // IDENTITÉ OPÉRATIONNELLE & PARCOURS`
-
-```text
-╔══════════════════════════════════════════════════════════════════════════════╗
-║  [root@myriamkho ~]# cat /etc/sysinfo/profile.conf                           ║
-╠══════════════════════════════════════════════════════════════════════════════╣
-║  NOM COMPLET     : Myriam Khorchani                                          ║
-║  POSTE ACTUEL    : Technicienne Systèmes et Réseaux en apprentissage         ║
-║  FORMATION       : BTS SIO option SISR (Solutions d'Infrastructure,          ║
-║                    Systèmes et Réseaux)                                      ║
-║  STRUCTURE D'ACC.: Confidentiel / Environnement professionnel sécurisé      ║
-║  FOCUS           : Administration SysAdmin, Architectures Réseaux,           ║
-║                    Cybersécurité défensive, Résilience & Supervision         ║
-╚══════════════════════════════════════════════════════════════════════════════╝
-Actuellement en apprentissage en tant que technicienne systèmes et réseaux dans le cadre de mon BTS SIO SISR, je conçois, administre et sécurise des environnements informatiques multi-OS. Mon approche allie rigueur d'exploitation, compréhension fine des flux réseau et sensibilité cybersécurité — de la segmentation et du durcissement des hôtes jusqu'à l'analyse d'incidents et la pratique continue sur Root-Me (Mko44).0x02 // MATRICE DE COMPÉTENCES TECHNIQUESDomaine d'ExpertisePérimètre & Technologies MaîtriséesAdministration Systèmes & Services d'AnnuaireLinux (Debian, Ubuntu : gestion services systemd, droits, SSH, LVM, logs) • Windows Server • Active Directory Domain Services (AD DS) (GPO, OU, gestion identités/accès) • DNS / DHCP / NTP / SMB • Sauvegarde, restauration et continuité d'activité (PRA / PCA)Ingénierie Réseau & Architectures d'InterconnexionModèle OSI / TCP-IP • VLAN / Trunking / STP • Routage statique & dynamique • VPN (IPsec / SSL) • Pare-feu & Filtrage (règles, NAT/PAT, segmentation de zones / DMZ) • Diagnostic & capture de trames (Wireshark, tcpdump, analyse de flux)Cybersécurité Opérationnelle, Hardening & Threat IntelDurcissement système (Hardening) & principe du moindre privilège • Analyse de vulnérabilités & cartographie d'exposition (scan réseau, audit de configuration) • Détection & investigation (corrélation de logs, supervision d'alertes, analyse comportementale) • Pratique offensive/défensive & CTF sur Root-Me (Mko44) : cryptographie, réseau, web security, systèmeVirtualisation, Automatisation & ScriptingVirtualisation d'infrastructures (hyperviseurs type VMware / Proxmox, gestion snapshots, templates, réseaux virtuels) • Scripting & Automatisation (Bash, PowerShell, Python) • Gestion de versions & workflows (Git / GitHub) • Notions de conteneurisation et supervision0x03 // TÉLÉMÉTRIE & ACTIVITÉ GITHUB0x04 // CANAL DE COMMUNICATIONPlaintext[STATUS: ONLINE] En recherche / poursuite d'apprentissage & échanges techniques Sys/Net/Sec
-├── LinkedIn : [https://www.linkedin.com/in/myriam-khorchani-855453433/](https://www.linkedin.com/in/myriam-khorchani-855453433/)
-├── Root-Me  : [https://www.root-me.org/Mko44](https://www.root-me.org/Mko44)
-└── Mail     : myriamkhorchani71@gmail.com
-// Built with precision for Systems, Networks & Cybersecurity • Myriam Khorchani
+À noter sur l'affichage GitHub : GitHub filtre parfois les attributs `style="..."` inline dans le Markdown pour des raisons de sécurité ; si certaines couleurs ou bordures paraissent simplifiées sur GitHub, les cadres en caractères spéciaux (`┌─┐`, `╔═╗`, `│`) resteront bien lisibles en vert sur fond noir[cite: 2]. Si tu veux m'envoyer une capture de la photo d'identité de ton CV, je peux adapter le dessin en caractères spéciaux pour qu'il ressemble encore plus à ta photo !
